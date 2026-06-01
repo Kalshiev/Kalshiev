@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hello! I'm Alonso
 
-<!--
-**Kalshiev/Kalshiev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+- Currently coding in Go and Python
+- Right now I'm building a themed personal library manager called [Lucien](github.com/Kalshiev/lucien)
+- Currently taking the backend developer course in [boot.dev](boot.dev)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Books I'm currently reading
+
+- Recursivity and Contingency by Yuk Hui
+- These Strange New Minds: How AI Learned to Talk and What It Means by Christopher Summerfield
+- Of Grammatology by Jaques Derrida
